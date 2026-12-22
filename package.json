@@ -71,7 +71,7 @@
     "@geshi/sdk": "file:packages/geshi-sdk",
     "@hono/node-server": "^2.1.11",
     "fast-xml-parser": "^5.12.1",
-    "hono": "^4.13.26",
+    "hono": "^4.13.27",
     "kysely": "^0.29.10",
     "parse5": "^8.1.1",
     "pg": "^8.23.1",
