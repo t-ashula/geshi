@@ -47,7 +47,7 @@
     "@playwright/test": "^1.66.0",
     "@types/node": "^25.9.13",
     "@types/pg": "^8.23.1",
-    "@vitejs/plugin-vue": "^6.1.1",
+    "@vitejs/plugin-vue": "^6.1.2",
     "@vitest/coverage-v8": "^4.1.8",
     "eslint": "^9.39.5",
     "eslint-config-prettier": "^10.2.0",
