@@ -44,7 +44,7 @@
     "node": ">=24 <25"
   },
   "devDependencies": {
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "@types/node": "^25.9.13",
     "@types/pg": "^8.23.1",
     "@vitejs/plugin-vue": "^6.1.2",
