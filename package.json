@@ -70,7 +70,7 @@
     "@geshi/plugin-sample-streaming": "file:packages/geshi-plugin-sample-streaming",
     "@geshi/sdk": "file:packages/geshi-sdk",
     "@hono/node-server": "^2.2.0",
-    "fast-xml-parser": "^5.12.1",
+    "fast-xml-parser": "^5.12.2",
     "hono": "^4.13.28",
     "kysely": "^0.29.10",
     "parse5": "^8.1.1",
